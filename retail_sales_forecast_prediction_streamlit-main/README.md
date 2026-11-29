@@ -215,10 +215,8 @@ The Streamlit dashboard allows users to:
 
 ## 👤 Author
 
-**AMAN SINGH CHAUHAN**
-Data Analyst / Machine Learning Enthusiast
+**Atmakuri Sai Gayathri**
 
-- GitHub: @amansingh82338(https://github.com/amansingh82338)
 
 ---
 
