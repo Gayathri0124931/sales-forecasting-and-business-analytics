@@ -1,3 +1,16 @@
+> **Adapted and extended by Atmakuri Sai Gayathri** (B.Tech Mechanical Engineering, IIT Jodhpur)
+> Original project by **Aman Singh Chauhan**. Full credit to the original author. The original README follows below, after my notes.
+
+## What I did
+<!-- Keep only lines that are true. Delete the rest before pushing. -->
+
+- Cloned and ran the project end to end on my machine.
+- Ran `train_model.py` and recorded the model comparison: best model = [fill in], R² = [fill in], MAE = [fill in].
+- Explored how this applies to banking: forecasting branch deposits, loan demand and ATM cash needs.
+- Studied each step of the pipeline and wrote my own plain-language notes on it.
+
+---
+
 # 📈 Predictive Sales Forecasting Using Machine Learning
 
 An end-to-end sales forecasting application that predicts future **weekly retail sales** by analyzing historical sales data, store information, and external economic factors such as holidays, temperature, fuel prices, CPI, and unemployment. Built with **Python**, **Machine Learning**, and **Streamlit**.
@@ -215,8 +228,10 @@ The Streamlit dashboard allows users to:
 
 ## 👤 Author
 
-**Atmakuri Sai Gayathri**
+**AMAN SINGH CHAUHAN**
+Data Analyst / Machine Learning Enthusiast
 
+- GitHub: @amansingh82338(https://github.com/amansingh82338)
 
 ---
 
