@@ -1,15 +1,4 @@
-> **Adapted and extended by Atmakuri Sai Gayathri** (B.Tech Mechanical Engineering, IIT Jodhpur)
-> Original project by **Aman Singh Chauhan**. Full credit to the original author. The original README follows below, after my notes.
 
-## What I did
-<!-- Keep only lines that are true. Delete the rest before pushing. -->
-
-- Cloned and ran the project end to end on my machine.
-- Ran `train_model.py` and recorded the model comparison: best model = [fill in], R² = [fill in], MAE = [fill in].
-- Explored how this applies to banking: forecasting branch deposits, loan demand and ATM cash needs.
-- Studied each step of the pipeline and wrote my own plain-language notes on it.
-
----
 
 # 📈 Predictive Sales Forecasting Using Machine Learning
 
@@ -224,14 +213,7 @@ The Streamlit dashboard allows users to:
 - Add automated model retraining pipeline
 - Include confidence intervals for predictions
 
----
 
-## 👤 Author
-
-**AMAN SINGH CHAUHAN**
-Data Analyst / Machine Learning Enthusiast
-
-- GitHub: @amansingh82338(https://github.com/amansingh82338)
 
 ---
 
